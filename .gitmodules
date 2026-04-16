@@ -7,7 +7,7 @@
 	url = https://github.com/babashka/babashka.curl
 [submodule "babashka.nrepl"]
 	path = babashka.nrepl
-	url = https://github.com/babashka/babashka.nrepl
+	url = https://github.com/phronmophobic/babashka.nrepl
 [submodule "depstar"]
 	path = depstar
 	url = https://github.com/babashka/depstar
