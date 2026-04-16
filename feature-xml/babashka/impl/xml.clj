@@ -1,6 +1,6 @@
 (ns babashka.impl.xml
   {:no-doc true}
-  (:require [babashka.impl.common :refer [ctx]]
+  (:require ;;[babashka.impl.common :refer [ctx]]
             [clojure.data.xml :as xml]
             [clojure.data.xml.event :as event]
             [clojure.data.xml.tree :as tree]
@@ -16,7 +16,7 @@
         (keyword? ns) (name ns)
         :else (str ns)))
 
-(defn alias-uri
+#_(defn alias-uri
   "Define a Clojure namespace aliases for xmlns uris.
   This sets up the current namespace for reading qnames denoted with
   Clojure's ::alias/keywords reader feature.
@@ -46,7 +46,7 @@
 
 (def xml-namespace
   {'aggregate-xmlns (copy-var xml/aggregate-xmlns xns)
-   'alias-uri       (copy-var alias-uri xns)
+   ;; 'alias-uri       (copy-var alias-uri xns)
    'as-qname        (copy-var xml/as-qname xns)
    'cdata           (copy-var xml/cdata xns)
    'element         (copy-var xml/element xns)
